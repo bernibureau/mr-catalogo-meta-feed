@@ -88,17 +88,6 @@
     "categoria": "Bazar"
   },
   {
-    "sku": "DG99-3320",
-    "productId": "34732547",
-    "marca": "",
-    "nombre": "",
-    "titulo": "",
-    "puntos": 45200,
-    "imagen": "https://www.americanexpress.com/es-ar/rewards/membership-rewards/getcatalogimage.mtw?productid=34732547&catalogid=132097&languageid=es_ar&imagetype=master1",
-    "link": "https://www.americanexpress.com/es-ar/rewards/membership-rewards/award/Delsey/DG99-3320/DG99-3320",
-    "categoria": "Bazar"
-  },
-  {
     "sku": "DG99-3322",
     "productId": "34733059",
     "marca": "",
@@ -129,6 +118,17 @@
     "puntos": 29000,
     "imagen": "https://www.americanexpress.com/es-ar/rewards/membership-rewards/getcatalogimage.mtw?productid=34735107&catalogid=132097&languageid=es_ar&imagetype=master1",
     "link": "https://www.americanexpress.com/es-ar/rewards/membership-rewards/award/Home-Collection/DG99-3330/DG99-3330",
+    "categoria": "Bazar"
+  },
+  {
+    "sku": "DG99-3352",
+    "productId": "34745603",
+    "marca": "",
+    "nombre": "",
+    "titulo": "",
+    "puntos": 17400,
+    "imagen": "https://www.americanexpress.com/es-ar/rewards/membership-rewards/getcatalogimage.mtw?productid=34745603&catalogid=132097&languageid=es_ar&imagetype=master1",
+    "link": "https://www.americanexpress.com/es-ar/rewards/membership-rewards/award/Oregon/DG99-3352/DG99-3352",
     "categoria": "Bazar"
   },
   {
@@ -363,17 +363,6 @@
     "categoria": "Bebidas"
   },
   {
-    "sku": "DG99-3308",
-    "productId": "34726659",
-    "marca": "Salentein",
-    "nombre": "Set x 6 Primus Pinot Noir",
-    "titulo": "Salentein Set x 6 Primus Pinot Noir",
-    "puntos": 88000,
-    "imagen": "https://www.americanexpress.com/es-ar/rewards/membership-rewards/getcatalogimage.mtw?productid=34726659&catalogid=132097&languageid=es_ar&imagetype=master1",
-    "link": "https://www.americanexpress.com/es-ar/rewards/membership-rewards/award/Salentein/DG99-3308/DG99-3308",
-    "categoria": "Bebidas"
-  },
-  {
     "sku": "DG99-3448",
     "productId": "34812419",
     "marca": "Hudson",
@@ -437,17 +426,6 @@
     "puntos": 27400,
     "imagen": "https://www.americanexpress.com/es-ar/rewards/membership-rewards/getcatalogimage.mtw?productid=34804227&catalogid=132097&languageid=es_ar&imagetype=master1",
     "link": "https://www.americanexpress.com/es-ar/rewards/membership-rewards/award/KitchenAid/DG99-3435/DG99-3435",
-    "categoria": "Cocina"
-  },
-  {
-    "sku": "DG99-3328",
-    "productId": "34734595",
-    "marca": "Philips",
-    "nombre": "Freidora de aire 6,2L",
-    "titulo": "Philips Freidora de aire 6,2L",
-    "puntos": 36100,
-    "imagen": "https://www.americanexpress.com/es-ar/rewards/membership-rewards/getcatalogimage.mtw?productid=34734595&catalogid=132097&languageid=es_ar&imagetype=master1",
-    "link": "https://www.americanexpress.com/es-ar/rewards/membership-rewards/award/Philips/DG99-3328/DG99-3328",
     "categoria": "Cocina"
   },
   {
@@ -539,17 +517,6 @@
     "categoria": "Coffee Break"
   },
   {
-    "sku": "DG99-3467",
-    "productId": "34827523",
-    "marca": "Stanley",
-    "nombre": "Termo 473ml Adventure TO GO",
-    "titulo": "Stanley Termo 473ml Adventure TO GO",
-    "puntos": 18300,
-    "imagen": "https://www.americanexpress.com/es-ar/rewards/membership-rewards/getcatalogimage.mtw?productid=34827523&catalogid=132097&languageid=es_ar&imagetype=master1",
-    "link": "https://www.americanexpress.com/es-ar/rewards/membership-rewards/award/Stanley/DG99-3467/DG99-3467",
-    "categoria": "Coffee Break"
-  },
-  {
     "sku": "DG99-3415",
     "productId": "34841347",
     "marca": "Oster",
@@ -624,17 +591,6 @@
     "puntos": 33800,
     "imagen": "https://www.americanexpress.com/es-ar/rewards/membership-rewards/getcatalogimage.mtw?productid=34857219&catalogid=132097&languageid=es_ar&imagetype=master1",
     "link": "https://www.americanexpress.com/es-ar/rewards/membership-rewards/award/Smart-Tek/DG99-3432/DG99-3432",
-    "categoria": "Coffee Break"
-  },
-  {
-    "sku": "DG99-3326",
-    "productId": "34734083",
-    "marca": "Ariete",
-    "nombre": "Cafetera",
-    "titulo": "Ariete Cafetera",
-    "puntos": 33900,
-    "imagen": "https://www.americanexpress.com/es-ar/rewards/membership-rewards/getcatalogimage.mtw?productid=34734083&catalogid=132097&languageid=es_ar&imagetype=master1",
-    "link": "https://www.americanexpress.com/es-ar/rewards/membership-rewards/award/Ariete/DG99-3326/DG99-3326",
     "categoria": "Coffee Break"
   },
   {
@@ -836,17 +792,6 @@
     "categoria": "Hogar"
   },
   {
-    "sku": "DG99-3352",
-    "productId": "34745603",
-    "marca": "Oregon",
-    "nombre": "Juego de toallas 650gr Oregon",
-    "titulo": "Oregon Juego de toallas 650gr Oregon",
-    "puntos": 17400,
-    "imagen": "https://www.americanexpress.com/es-ar/rewards/membership-rewards/getcatalogimage.mtw?productid=34745603&catalogid=132097&languageid=es_ar&imagetype=master1",
-    "link": "https://www.americanexpress.com/es-ar/rewards/membership-rewards/award/Oregon/DG99-3352/DG99-3352",
-    "categoria": "Hogar"
-  },
-  {
     "sku": "DG99-3438",
     "productId": "34809859",
     "marca": "",
@@ -891,17 +836,6 @@
     "categoria": "Pequeños Electro"
   },
   {
-    "sku": "DG99-3351",
-    "productId": "34745347",
-    "marca": "Peabody",
-    "nombre": "Mixer",
-    "titulo": "Peabody Mixer",
-    "puntos": 17400,
-    "imagen": "https://www.americanexpress.com/es-ar/rewards/membership-rewards/getcatalogimage.mtw?productid=34745347&catalogid=132097&languageid=es_ar&imagetype=master1",
-    "link": "https://www.americanexpress.com/es-ar/rewards/membership-rewards/award/Peabody/DG99-3351/DG99-3351",
-    "categoria": "Pequeños Electro"
-  },
-  {
     "sku": "DG99-3444",
     "productId": "34811395",
     "marca": "Black & Decker",
@@ -932,17 +866,6 @@
     "puntos": 28300,
     "imagen": "https://www.americanexpress.com/es-ar/rewards/membership-rewards/getcatalogimage.mtw?productid=34826499&catalogid=132097&languageid=es_ar&imagetype=master1",
     "link": "https://www.americanexpress.com/es-ar/rewards/membership-rewards/award/Black-Decker/DG99-3463/DG99-3463",
-    "categoria": "Pequeños Electro"
-  },
-  {
-    "sku": "DG99-3433",
-    "productId": "34821891",
-    "marca": "Peabody",
-    "nombre": "Batidora de mesa",
-    "titulo": "Peabody Batidora de mesa",
-    "puntos": 29500,
-    "imagen": "https://www.americanexpress.com/es-ar/rewards/membership-rewards/getcatalogimage.mtw?productid=34821891&catalogid=132097&languageid=es_ar&imagetype=master1",
-    "link": "https://www.americanexpress.com/es-ar/rewards/membership-rewards/award/Peabody/DG99-3433/DG99-3433",
     "categoria": "Pequeños Electro"
   },
   {
@@ -1078,17 +1001,6 @@
     "categoria": "TV y Audio"
   },
   {
-    "sku": "DG99-3424",
-    "productId": "34843651",
-    "marca": "Philips",
-    "nombre": "Smart TV 4K 50\"",
-    "titulo": "Philips Smart TV 4K 50\"",
-    "puntos": 129400,
-    "imagen": "https://www.americanexpress.com/es-ar/rewards/membership-rewards/getcatalogimage.mtw?productid=34843651&catalogid=132097&languageid=es_ar&imagetype=master1",
-    "link": "https://www.americanexpress.com/es-ar/rewards/membership-rewards/award/Philips/DG99-3424/DG99-3424",
-    "categoria": "TV y Audio"
-  },
-  {
     "sku": "DG99-3303",
     "productId": "34739715",
     "marca": "Jabra",
@@ -1185,17 +1097,6 @@
     "puntos": 235900,
     "imagen": "https://www.americanexpress.com/es-ar/rewards/membership-rewards/getcatalogimage.mtw?productid=34821635&catalogid=132097&languageid=es_ar&imagetype=master1",
     "link": "https://www.americanexpress.com/es-ar/rewards/membership-rewards/award/Samsung/DG99-3458/DG99-3458",
-    "categoria": "TV y Audio"
-  },
-  {
-    "sku": "DG99-3296",
-    "productId": "34753283",
-    "marca": "Philips",
-    "nombre": "Smart TV 65\"",
-    "titulo": "Philips Smart TV 65\"",
-    "puntos": 267000,
-    "imagen": "https://www.americanexpress.com/es-ar/rewards/membership-rewards/getcatalogimage.mtw?productid=34753283&catalogid=132097&languageid=es_ar&imagetype=master1",
-    "link": "https://www.americanexpress.com/es-ar/rewards/membership-rewards/award/Philips/DG99-3296/DG99-3296",
     "categoria": "TV y Audio"
   },
   {
