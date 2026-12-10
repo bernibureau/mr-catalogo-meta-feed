@@ -374,17 +374,6 @@
     "categoria": "Bebidas"
   },
   {
-    "sku": "DG99-3461",
-    "productId": "34825987",
-    "marca": "Vondom",
-    "nombre": "Cava para 12 botellas",
-    "titulo": "Vondom Cava para 12 botellas",
-    "puntos": 51400,
-    "imagen": "https://www.americanexpress.com/es-ar/rewards/membership-rewards/getcatalogimage.mtw?productid=34825987&catalogid=132097&languageid=es_ar&imagetype=master1",
-    "link": "https://www.americanexpress.com/es-ar/rewards/membership-rewards/award/Vondom/DG99-3461/DG99-3461",
-    "categoria": "Bebidas"
-  },
-  {
     "sku": "DG99-3311",
     "productId": "34758147",
     "marca": "Salentein",
@@ -495,6 +484,17 @@
     "categoria": "Cocina"
   },
   {
+    "sku": "DG99-3340",
+    "productId": "34737667",
+    "marca": "Hudson",
+    "nombre": "Bateria de cocina 5 piezas",
+    "titulo": "Hudson Bateria de cocina 5 piezas",
+    "puntos": 23000,
+    "imagen": "https://www.americanexpress.com/es-ar/rewards/membership-rewards/getcatalogimage.mtw?productid=34737667&catalogid=132097&languageid=es_ar&imagetype=master1",
+    "link": "https://www.americanexpress.com/es-ar/rewards/membership-rewards/award/Hudson/DG99-3340/DG99-3340",
+    "categoria": "Cocina"
+  },
+  {
     "sku": "DG99-3336",
     "productId": "34736643",
     "marca": "Stanley",
@@ -536,6 +536,17 @@
     "puntos": 27400,
     "imagen": "https://www.americanexpress.com/es-ar/rewards/membership-rewards/getcatalogimage.mtw?productid=34804227&catalogid=132097&languageid=es_ar&imagetype=master1",
     "link": "https://www.americanexpress.com/es-ar/rewards/membership-rewards/award/KitchenAid/DG99-3435/DG99-3435",
+    "categoria": "Cocina"
+  },
+  {
+    "sku": "DG99-3329",
+    "productId": "34734851",
+    "marca": "SmartLife",
+    "nombre": "Horno eléctrico 40L",
+    "titulo": "SmartLife Horno eléctrico 40L",
+    "puntos": 31300,
+    "imagen": "https://www.americanexpress.com/es-ar/rewards/membership-rewards/getcatalogimage.mtw?productid=34734851&catalogid=132097&languageid=es_ar&imagetype=master1",
+    "link": "https://www.americanexpress.com/es-ar/rewards/membership-rewards/award/SmartLife/DG99-3329/DG99-3329",
     "categoria": "Cocina"
   },
   {
@@ -1056,6 +1067,17 @@
     "categoria": "Hogar"
   },
   {
+    "sku": "DG99-3262",
+    "productId": "34670339",
+    "marca": "",
+    "nombre": "",
+    "titulo": "",
+    "puntos": 49500,
+    "imagen": "https://www.americanexpress.com/es-ar/rewards/membership-rewards/getcatalogimage.mtw?productid=34670339&catalogid=132097&languageid=es_ar&imagetype=master1",
+    "link": "https://www.americanexpress.com/es-ar/rewards/membership-rewards/award/Delsey/DG99-3262/DG99-3262",
+    "categoria": "Hogar"
+  },
+  {
     "sku": "DG99-3438",
     "productId": "34809859",
     "marca": "",
@@ -1130,6 +1152,17 @@
     "puntos": 16400,
     "imagen": "https://www.americanexpress.com/es-ar/rewards/membership-rewards/getcatalogimage.mtw?productid=34914051&catalogid=132097&languageid=es_ar&imagetype=master1",
     "link": "https://www.americanexpress.com/es-ar/rewards/membership-rewards/award/Black-Decker/DG99-3540/DG99-3540",
+    "categoria": "Pequeños Electro"
+  },
+  {
+    "sku": "DG99-3354",
+    "productId": "34746115",
+    "marca": "Smart Life",
+    "nombre": "Pava eléctrica 1,7L",
+    "titulo": "Smart Life Pava eléctrica 1,7L",
+    "puntos": 16700,
+    "imagen": "https://www.americanexpress.com/es-ar/rewards/membership-rewards/getcatalogimage.mtw?productid=34746115&catalogid=132097&languageid=es_ar&imagetype=master1",
+    "link": "https://www.americanexpress.com/es-ar/rewards/membership-rewards/award/Smart-Life/DG99-3354/DG99-3354",
     "categoria": "Pequeños Electro"
   },
   {
@@ -1856,17 +1889,6 @@
     "puntos": 72800,
     "imagen": "https://www.americanexpress.com/es-ar/rewards/membership-rewards/getcatalogimage.mtw?productid=34740483&catalogid=132097&languageid=es_ar&imagetype=master1",
     "link": "https://www.americanexpress.com/es-ar/rewards/membership-rewards/award/Samsung/DG99-3306/DG99-3306",
-    "categoria": "Tecno"
-  },
-  {
-    "sku": "DG99-3304",
-    "productId": "34739971",
-    "marca": "Samsung",
-    "nombre": "Galaxy Watch8 40mm",
-    "titulo": "Samsung Galaxy Watch8 40mm",
-    "puntos": 97300,
-    "imagen": "https://www.americanexpress.com/es-ar/rewards/membership-rewards/getcatalogimage.mtw?productid=34739971&catalogid=132097&languageid=es_ar&imagetype=master1",
-    "link": "https://www.americanexpress.com/es-ar/rewards/membership-rewards/award/Samsung/DG99-3304/DG99-3304",
     "categoria": "Tecno"
   },
   {
